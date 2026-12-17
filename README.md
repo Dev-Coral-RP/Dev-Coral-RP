@@ -19,8 +19,6 @@ taking a project from nothing to something people actually use, not just the UI 
 now that's meant building a donation platform with real payment processing, a member portal
 with its own permissions system, and the deploy pipeline that ships it.
 
-I also rebuild popular websites for fun sometimes, just to see how they're put together.
-
 ## Tech Stack
 
 <p align="left">

@@ -2,8 +2,8 @@
 
 # Tom Coral
 
-**Full-Stack Developer** building complete, production-ready web applications —
-from interface design through to backend architecture, payments, and deployment.
+Full-stack developer. I build websites and the backend stuff behind them —
+payments, auth, deployment, all of it.
 
 [![Website](https://img.shields.io/badge/Website-devcoral.xyz-0A0A0A?style=flat-square)](https://devcoral.xyz)
 [![Discord](https://img.shields.io/badge/Discord-dev__coral-5865F2?style=flat-square&logo=discord&logoColor=white)](https://discord.com)
@@ -14,11 +14,12 @@ from interface design through to backend architecture, payments, and deployment.
 
 ## About
 
-I design and build full-stack products end to end: responsive, modern interfaces paired with
-the backend systems, integrations, and infrastructure that support them. I enjoy taking a
-project from a blank page through to something real people actually use — including the parts
-that don't show up in a demo, like payment processing, error monitoring, and deployment
-pipelines.
+I mostly work in JavaScript — React on the frontend, Node/Express on the backend. I like
+taking a project from nothing to something people actually use, not just the UI part. Right
+now that's meant building a donation platform with real payment processing, a member portal
+with its own permissions system, and the deploy pipeline that ships it.
+
+I also rebuild popular websites for fun sometimes, just to see how they're put together.
 
 ## Tech Stack
 
@@ -38,24 +39,19 @@ pipelines.
 
 ## Projects
 
-**[Yorkshire Bike Marshals](https://yorkshirebikemarshals.com)**
-Public website, donation platform, event registration, and a self-service portal for a UK
-charity motorcycle marshal group — including online payments, automated email, error
-monitoring, and a CI/CD pipeline that deploys straight to production.
-`React` `Express` `SQLite` `SumUp` `Resend` `Sentry` `GitHub Actions`
+**[Yorkshire Bike Marshals](https://yorkshirebikemarshals.com)** — website, donations and
+event registration (with real card payments via SumUp), plus a portal volunteers use to sign
+up and manage their own details. Built and run by me, including the server it's hosted on.
+`React` `Express` `SQLite` `SumUp` `Resend` `Sentry`
 
-**[Coral-Bot](https://coralbot.xyz)**
-A feature-rich Discord bot with seamless third-party integrations.
+**[Coral-Bot](https://coralbot.xyz)** — a Discord bot with a bunch of integrations.
 `Node.js` `Discord.js`
 
-**Lootbound**
-A two-part project for a Discord-based game economy: a crate-economy and trading bot
-(`lootbound-bot`), and a concierge bot (`lootkeeper-bot`) that provisions and runs the game
-server itself.
+**Lootbound** — two bots for a Discord game economy. One handles crates and trading
+(`lootbound-bot`), the other sets up and runs the actual game server (`lootkeeper-bot`).
 `Node.js` `Discord.js`
 
-**Coral's Library Bot**
-A Discord bot built for Coral's Library community.
+**Coral's Library Bot** — Discord bot for Coral's Library.
 `Node.js` `Discord.js`
 
 ## GitHub Stats
@@ -67,5 +63,5 @@ A Discord bot built for Coral's Library community.
 
 ## Contact
 
-Open to hearing about interesting projects or opportunities — reach out via
-[devcoral.xyz](https://devcoral.xyz) or on Discord (`dev_coral`).
+Working on something interesting? Message me on [Discord](https://discord.com) (`dev_coral`)
+or check [devcoral.xyz](https://devcoral.xyz).
